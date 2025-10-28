@@ -1,0 +1,18 @@
+Title,Body,Labels,Assignees,Milestone,Status
+Complete UNV Enrollment,"Confirm volunteer profiles, finalize access.",training,,Sprint 0,To Do
+Kobo Training Session,Walkthrough of Kobo Toolbox setup and ARIANA form design.,"team: tool-dev, training",,Sprint 0,To Do
+AI & Data Ethics Session,Responsible AI principles and data quality check basics.,"team: ai-dashboard, training",,Sprint 0,To Do
+GIS Basics Training,"Mapping, data layers, and linking Kobo data to maps.","team: gis, training",,Sprint 0,To Do
+Transfer ARIANA Forms into Kobo,Create multilingual Kobo forms and configure permissions.,"team: tool-dev, phase: sprint-1",,Sprint 1,To Do
+Add Basic Data Quality Rules,Create logic checks for incomplete or inconsistent answers.,"team: tool-dev, phase: sprint-1",,Sprint 1,To Do
+Design Simple AI Checks,Build scripts to highlight anomalies in collected data.,"team: ai-dashboard, phase: sprint-1",,Sprint 1,To Do
+Gather Armenia Basemaps,"Collect boundaries, infrastructure, and hazard maps.","team: gis, phase: sprint-1",,Sprint 1,To Do
+Set Up Collaborative Workflow,"Agree on folder structure, file naming, and data sharing.","documentation, phase: sprint-1",,Sprint 1,To Do
+Pilot Kobo Forms,"Test forms with sample data, check offline use, and sync issues.","team: tool-dev, phase: sprint-2",,Sprint 2,To Do
+Run Data Quality Checks,Test AI anomaly detection scripts on pilot dataset.,"team: ai-dashboard, phase: sprint-2",,Sprint 2,To Do
+Overlay Kobo Data on Maps,Visualize collected data spatially with GIS layers.,"team: gis, phase: sprint-2",,Sprint 2,To Do
+Review Full Workflow,Ensure end-to-end link between data → analysis → visualization.,"all-teams, phase: sprint-2",,Sprint 2,To Do
+Finalize Kobo Forms & Workflows,Apply fixes and finalize structure for Kobo system.,"team: tool-dev, phase: sprint-3",,Sprint 3,To Do
+Stabilize Scripts & Dashboards,Finalize dashboards and automate data sync.,"team: ai-dashboard, phase: sprint-3",,Sprint 3,To Do
+Produce Final GIS Layers,Combine hazard maps and field data layers for final product.,"team: gis, phase: sprint-3",,Sprint 3,To Do
+Documentation & Handover,"Create final user manuals, documentation, and lessons learned.","documentation, phase: sprint-3",,Sprint 3,To Do
